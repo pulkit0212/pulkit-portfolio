@@ -11,7 +11,8 @@ export type CaseStudy = {
   keyDecisions: string[] | null;
   challenge: string | null;
   impact: string | null;
-  mediaPath: string | null;
+  /** Screenshot paths under /public — empty = no media block */
+  mediaPaths: string[];
   playStoreUrl: string | null;
 };
 
@@ -30,7 +31,16 @@ export const caseStudies: CaseStudy[] = [
       "Integrating the AI meeting workflow — bot joins/initiates meetings, captures conversation, generates transcript — required managing async state across mobile app, backend, and AI system simultaneously (loading/error/success states, lifecycle-aware coroutine work).",
     impact:
       "Built and shipped as the primary mobile client for an AI-driven meeting platform — covering meeting workflows, AI bot integration, and transcript delivery end-to-end on Android.",
-    mediaPath: "/projects/artivaa.png",
+    mediaPaths: [
+      "/projects/artivaa.png",
+      "/projects/artivaa-2.png",
+      "/projects/artivaa-3.png",
+      "/projects/artivaa-4.png",
+      "/projects/artivaa-5.png",
+      "/projects/artivaa-6.png",
+      "/projects/artivaa-7.png",
+      "/projects/artivaa-8.png",
+    ],
     playStoreUrl: null,
   },
   {
@@ -46,7 +56,13 @@ export const caseStudies: CaseStudy[] = [
       "Built a scanning module that stays fast and responsive under continuous, repeated barcode scans — handling correct product ID, local data writes, and UI responsiveness without blocking the user. Did this while introducing modern patterns into legacy code without destabilizing existing functionality.",
     impact:
       "Modernized a live production application without downtime — introduced Kotlin, Coroutines, and Room into an active Java codebase while shipping new modules used in real warehouse operations.",
-    mediaPath: "/projects/warehouse.png",
+    mediaPaths: [
+      "/projects/warehouse.png",
+      "/projects/warehouse-2.png",
+      "/projects/warehouse-3.png",
+      "/projects/warehouse-4.png",
+      "/projects/warehouse-5.png",
+    ],
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=in.roxfort.app.zwing.vendor&hl=en_IN",
   },
@@ -63,7 +79,7 @@ export const caseStudies: CaseStudy[] = [
       "Diagnosing whether bugs were architectural or implementation-level, and solving each in a way that stayed maintainable as features were added — while shipping to a fixed timeline.",
     impact:
       "Delivered a full consumer app from scratch to production within project timeline, covering training tools, social feed, and API-driven content — shipped as a complete owner-built product.",
-    mediaPath: null,
+    mediaPaths: [],
     playStoreUrl: null,
   },
   {
@@ -79,7 +95,13 @@ export const caseStudies: CaseStudy[] = [
       "Handling real-time call states (connecting, connected, disconnected, permission failures, network drops, lifecycle changes) reliably — problems that don't show up in typical API-driven apps. Also drove performance improvements across the app.",
     impact:
       "Integrated real-time video calling (Agora) as a core part of a telemedicine flow connecting patients and doctors — handled full call lifecycle and reliability across network conditions.",
-    mediaPath: "/projects/ph7.png",
+    mediaPaths: [
+      "/projects/ph7.png",
+      "/projects/ph7-2.png",
+      "/projects/ph7-3.png",
+      "/projects/ph7-4.png",
+      "/projects/ph7-5.png",
+    ],
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=app.ph7&hl=en_IN",
   },

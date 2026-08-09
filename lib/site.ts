@@ -41,5 +41,5 @@ export const hero = {
   headline:
     "I build Android apps that go from zero to production — and stay there.",
   support:
-    "12+ apps shipped from scratch across Fintech, E-commerce & Healthcare. Promoted to Team Lead within 3 months at Ginesys One — owning Android for a nationwide retail POS platform, mentoring juniors, and shipping Kotlin + Jetpack Compose with MVVM / Clean Architecture that holds up in production.",
+    "12+ apps shipped from scratch across Fintech, E-commerce & Healthcare. Team Lead at Ginesys One — owning Android for a nationwide retail POS platform, mentoring engineers, and shipping with Kotlin, Jetpack Compose, and MVVM / Clean Architecture that holds up in production.",
 } as const;

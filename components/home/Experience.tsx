@@ -9,24 +9,24 @@ export function Experience() {
       aria-labelledby="experience-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-surface lg:scroll-mt-6"
     >
-      <Container className="py-16 sm:py-20 lg:py-24">
+      <Container className="py-12 sm:py-14 lg:py-16">
         <Reveal>
           <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Experience
           </p>
           <h2
             id="experience-heading"
-            className="mt-3 max-w-[12ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            className="mt-3 max-w-[12ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
           >
             Ownership over time
           </h2>
-          <p className="mt-4 max-w-lg text-base leading-relaxed text-muted sm:text-lg">
+          <p className="mt-3 max-w-lg text-base leading-relaxed text-muted">
             Roles and delivery focus — from prototypes to Team Lead on a retail
             POS product line.
           </p>
         </Reveal>
 
-        <ol className="relative mt-12 space-y-0 border-l border-border">
+        <ol className="relative mt-8 space-y-0 border-l border-border">
           {experience.map((role, index) => (
             <Reveal key={role.id} delay={index * 0.04}>
               <li className="relative pl-6 sm:pl-8">
@@ -34,7 +34,7 @@ export function Experience() {
                   aria-hidden
                   className="absolute -left-[5px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-accent bg-surface"
                 />
-                <article className="min-w-0 pb-12 last:pb-0">
+                <article className="min-w-0 pb-8 last:pb-0">
                   <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-x-6">
                     <h3 className="min-w-0 font-heading text-xl font-semibold tracking-tight text-ink sm:text-2xl">
                       <span className="block sm:inline">{role.title}</span>

@@ -11,12 +11,11 @@ export function Hero() {
       aria-labelledby="hero-heading"
       className="relative overflow-x-clip border-b border-border bg-background"
     >
-      <Container className="relative max-w-none py-12 sm:py-16 lg:py-20 xl:py-24 lg:pr-16 xl:pr-24">
-        <div className="relative flex items-center overflow-hidden rounded-lg border border-border/60 bg-[radial-gradient(ellipse_at_70%_45%,color-mix(in_oklab,var(--color-accent)_6%,transparent),transparent_55%)] px-5 py-8 sm:px-8 sm:py-10 lg:pl-10 lg:pr-14 lg:py-10 xl:pl-12 xl:pr-16">
-          <div className="flex w-full flex-col gap-10 lg:flex-row lg:items-center lg:gap-8 xl:gap-12">
-            {/* Entire text block — centered as one unit against the phone */}
+      <Container className="relative max-w-none py-8 sm:py-10 lg:py-12 lg:pr-14 xl:pr-20">
+        <div className="relative flex items-center overflow-hidden rounded-lg border border-border/60 bg-[radial-gradient(ellipse_at_70%_45%,color-mix(in_oklab,var(--color-accent)_6%,transparent),transparent_55%)] px-5 py-7 sm:px-8 sm:py-8 lg:pl-10 lg:pr-12 lg:py-9 xl:pl-12 xl:pr-14">
+          <div className="flex w-full flex-col gap-8 lg:flex-row lg:items-center lg:gap-8 xl:gap-10">
             <div className="min-w-0 w-full max-w-xl lg:max-w-none lg:flex-1">
-              <p className="mb-4 font-mono text-[12px] font-medium uppercase tracking-[0.18em] text-accent sm:text-[13px]">
+              <p className="mb-3 font-mono text-[12px] font-medium uppercase tracking-[0.18em] text-accent sm:text-[13px]">
                 {hero.eyebrow}
               </p>
 
@@ -27,11 +26,11 @@ export function Hero() {
                 {hero.headline}
               </h1>
 
-              <p className="mt-7 max-w-xl text-base leading-relaxed text-muted sm:mt-8 sm:text-lg">
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
                 {hero.support}
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
                 <Button
                   href={site.resumePath}
                   variant="primary"
@@ -60,7 +59,7 @@ export function Hero() {
                 </Button>
                 <Button
                   href={`mailto:${site.email}`}
-                  variant="ghost"
+                  variant="secondary"
                   size="lg"
                   className="w-full sm:w-auto"
                   external
@@ -70,7 +69,7 @@ export function Hero() {
               </div>
             </div>
 
-            <div className="flex w-full shrink-0 items-center justify-center lg:w-auto lg:max-w-[45%] lg:justify-end lg:pr-2 xl:max-w-[48%] xl:pr-4">
+            <div className="flex w-full shrink-0 items-center justify-center lg:w-auto lg:max-w-[45%] lg:justify-end xl:max-w-[48%]">
               <HeroVisual />
             </div>
           </div>

@@ -9,31 +9,31 @@ export function About() {
       aria-labelledby="about-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-surface lg:scroll-mt-6"
     >
-      <Container wide className="py-14 sm:py-20 lg:py-24">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
+      <Container wide className="py-12 sm:py-14 lg:py-16">
+        <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
           <Reveal>
             <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
               About
             </p>
             <h2
               id="about-heading"
-              className="mt-3 max-w-[12ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-5xl"
+              className="mt-3 max-w-[14ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
             >
-              Scalable Android, and raising the bar with the team.
+              Building solid Android — and stronger teams.
             </h2>
           </Reveal>
 
           <Reveal delay={0.05}>
-            <div className="space-y-4 lg:pt-10">
+            <div className="space-y-4">
               <p className="max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-                5+ years building Android products end to end. B.Tech in Computer
+                5+ years shipping Android products end to end. B.Tech in Computer
                 Science from Amity University (2020). Based in Gurgaon; open to{" "}
                 {site.locationPreference}.
               </p>
               <p className="max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-                Promoted to Team Lead within 3 months at my current role. I care
-                about scalable architecture and mentoring — clear ownership,
-                solid reviews, and shipping work that holds up in production.
+                As Team Lead at Ginesys One, I own Android delivery for our POS
+                platform — architecture, mentoring, and the day-to-day craft of
+                shipping code that stays reliable in production.
               </p>
             </div>
           </Reveal>

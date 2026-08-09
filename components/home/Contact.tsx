@@ -36,29 +36,32 @@ export function Contact() {
       aria-labelledby="contact-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-background lg:scroll-mt-6"
     >
-      <Container wide className="py-14 sm:py-20 lg:py-24">
+      <Container wide className="py-12 sm:py-14 lg:py-16">
         <Reveal>
           <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Contact
           </p>
           <h2
             id="contact-heading"
-            className="mt-3 max-w-[10ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            className="mt-3 max-w-[10ch] font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
           >
             Reach out directly.
           </h2>
-          <p className="mt-4 max-w-md text-base leading-relaxed text-muted sm:text-lg">
+          <p className="mt-3 max-w-md text-base leading-relaxed text-muted">
             Email, phone, LinkedIn, or GitHub — no contact form.
           </p>
         </Reveal>
 
-        <ul className="mt-12 grid max-w-3xl gap-0 border-t border-border sm:grid-cols-2">
-          {items.map((item, index) => (
-            <Reveal key={item.label} delay={index * 0.03}>
-              <li className="min-w-0 border-b border-border sm:odd:border-r">
+        <Reveal delay={0.04}>
+          <ul className="mt-8 grid max-w-3xl grid-cols-1 border border-border sm:grid-cols-2">
+            {items.map((item) => (
+              <li
+                key={item.label}
+                className="min-w-0 border-border sm:odd:border-r sm:[&:nth-child(-n+2)]:border-b max-sm:border-b max-sm:last:border-b-0"
+              >
                 <a
                   href={item.href}
-                  className="group block p-5 transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent/40 sm:p-6"
+                  className="group flex h-full min-h-[5.75rem] flex-col justify-center px-5 py-5 transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent/40 sm:px-6"
                   {...(item.external
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
@@ -66,14 +69,14 @@ export function Contact() {
                   <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                     {item.label}
                   </p>
-                  <p className="mt-2 break-all font-heading text-base font-semibold text-ink group-hover:text-accent sm:text-lg">
+                  <p className="mt-1.5 break-all font-heading text-base font-semibold leading-snug text-ink group-hover:text-accent">
                     {item.value}
                   </p>
                 </a>
               </li>
-            </Reveal>
-          ))}
-        </ul>
+            ))}
+          </ul>
+        </Reveal>
       </Container>
     </section>
   );

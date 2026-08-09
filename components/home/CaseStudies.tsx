@@ -183,21 +183,31 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
                     )}
                   </div>
                 </div>
-                {study.mediaPath ? (
+                {study.mediaPaths.length > 0 ? (
                   <div>
                     <h4 className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
-                      Media
+                      Screenshots
                     </h4>
-                    <div className="mt-2 overflow-hidden rounded-md border border-border bg-surface">
-                      <Image
-                        src={study.mediaPath}
-                        alt={`${study.title} screenshot`}
-                        width={720}
-                        height={1280}
-                        className="h-auto w-full"
-                        sizes="(max-width: 640px) 100vw, 28vw"
-                      />
-                    </div>
+                    <ul className="-mx-1 mt-2 flex gap-3 overflow-x-auto px-1 pb-2 [scrollbar-width:thin]">
+                      {study.mediaPaths.map((src, index) => (
+                        <li
+                          key={src}
+                          className="w-[140px] shrink-0 overflow-hidden rounded-md border border-border bg-surface sm:w-[160px]"
+                        >
+                          <Image
+                            src={src}
+                            alt={`${study.title} screenshot ${index + 1}`}
+                            width={720}
+                            height={1280}
+                            className="h-auto w-full"
+                            sizes="160px"
+                          />
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-1 font-mono text-[10px] text-muted">
+                      Scroll → {study.mediaPaths.length} screens
+                    </p>
                   </div>
                 ) : null}
               </div>
@@ -216,7 +226,7 @@ export function CaseStudies() {
       aria-labelledby="case-studies-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-background lg:scroll-mt-6"
     >
-      <Container wide className="py-16 sm:py-20 lg:py-24">
+      <Container wide className="py-12 sm:py-14 lg:py-16">
         <Reveal>
           <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Case studies

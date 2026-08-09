@@ -21,7 +21,7 @@ export const experience: ExperienceRole[] = [
     highlights: [
       "Owns Android dev lifecycle for POS product line (retail ERP)",
       "Built MVVM + Jetpack Compose modules, reusable components",
-      "Promoted to Team Lead in 3 months, mentors 2 juniors",
+      "Team Lead for Android — mentors 2 juniors",
       "Modernized legacy Java → Kotlin + MVVM",
       "Shipped to Play Store w/ tablet + landscape support",
       "Implemented CI/CD pipeline for unit testing",

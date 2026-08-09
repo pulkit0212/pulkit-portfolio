@@ -9,7 +9,7 @@ export function OtherProjects() {
       aria-labelledby="projects-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-surface lg:scroll-mt-6"
     >
-      <Container wide className="py-16 sm:py-20 lg:py-24">
+      <Container wide className="py-12 sm:py-14 lg:py-16">
         <Reveal>
           <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Other projects

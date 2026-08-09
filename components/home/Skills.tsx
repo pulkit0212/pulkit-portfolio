@@ -9,7 +9,7 @@ export function Skills() {
       aria-labelledby="skills-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-background lg:scroll-mt-6"
     >
-      <Container wide className="py-16 sm:py-20 lg:py-24">
+      <Container wide className="py-12 sm:py-14 lg:py-16">
         <Reveal>
           <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Skills
@@ -25,7 +25,7 @@ export function Skills() {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {skillGroups.map((group, index) => (
             <Reveal key={group.id} delay={index * 0.04}>
               <div className="min-w-0 border-t border-border pt-5">

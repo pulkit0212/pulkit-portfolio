@@ -9,7 +9,7 @@ export function Exploring() {
       aria-labelledby="exploring-heading"
       className="scroll-mt-[calc(var(--header-h)+0.75rem)] border-b border-border bg-background lg:scroll-mt-6"
     >
-      <Container wide className="py-10 sm:py-12 lg:py-14">
+      <Container wide className="py-8 sm:py-10 lg:py-12">
         <Reveal>
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
             <div className="min-w-0">
