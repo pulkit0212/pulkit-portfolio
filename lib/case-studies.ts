@@ -45,7 +45,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: "warehouse",
-    title: "Warehouse & Inventory Management App",
+    title: "Zwing POS — Warehouse & Inventory",
     stack: ["Kotlin", "MVVM", "Room", "Retrofit", "Hilt"],
     context: "GRN, stock transfer/adjustment, real-time inventory.",
     role: "Modernized an existing Java production codebase — new modules, architecture improvements, incremental migration (not a rewrite)",
@@ -64,7 +64,7 @@ export const caseStudies: CaseStudy[] = [
       "/projects/warehouse-5.png",
     ],
     playStoreUrl:
-      "https://play.google.com/store/apps/details?id=in.roxfort.app.zwing.vendor&hl=en_IN",
+      "https://play.google.com/store/apps/details?id=in.roxfort.app.zwing.vendor",
   },
   {
     id: "hoofzy",
@@ -80,7 +80,19 @@ export const caseStudies: CaseStudy[] = [
     impact:
       "Delivered a full consumer app from scratch to production within project timeline, covering training tools, social feed, and API-driven content — shipped as a complete owner-built product.",
     mediaPaths: [],
-    playStoreUrl: null,
+    playStoreUrl: "https://play.google.com/store/apps/details?id=app.hoofzy",
+  },
+  {
+    id: "teesas",
+    title: "Teesas Education",
+    stack: ["Android", "Offline learning"],
+    context: "Education platform with video lessons, practice tests and quizzes.",
+    role: "Contributed to offline-learning workflows at Appentus Technologies, including downloadable lessons and practice content.",
+    keyDecisions: ["Designed learning flows to support access to downloaded content when connectivity was unavailable."],
+    challenge: "Maintaining access to learning materials across intermittent connectivity and keeping offline learning flows usable.",
+    impact: "Supported learning access beyond always-online conditions through downloadable content.",
+    mediaPaths: [],
+    playStoreUrl: "https://play.google.com/store/apps/details?id=app.teesas",
   },
   {
     id: "ph7",
@@ -103,6 +115,6 @@ export const caseStudies: CaseStudy[] = [
       "/projects/ph7-5.png",
     ],
     playStoreUrl:
-      "https://play.google.com/store/apps/details?id=app.ph7&hl=en_IN",
+      "https://play.google.com/store/apps/details?id=app.ph7",
   },
 ];
