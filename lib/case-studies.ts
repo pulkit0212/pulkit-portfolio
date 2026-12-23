@@ -20,22 +20,22 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "artivaa",
     title: "Artivaa AI",
-    stack: ["Kotlin", "Jetpack Compose", "MVVM"],
+    stack: ["Kotlin", "Jetpack Compose", "MVVM", "Hilt", "Retrofit", "Whisper", "Gemini"],
     context:
-      "Meeting dashboards, workspace collaboration, real-time sync, offline support.",
-    role: "End-to-end ownership, built from scratch (Android + Jetpack Compose)",
+      "Independent AI-assisted meeting intelligence project: meeting workspace, transcription, summaries and action items.",
+    role: "Designed and developed the independent project with AI assistance, including its Compose Android client and supporting web/backend workflows.",
     keyDecisions: [
-      "Chose Compose with a state-driven UI → ViewModel → Repository/API flow, keeping UI purely for rendering state while business logic stayed separate. Learned Compose mid-project while shipping a real product.",
+      "Chose Compose with a state-driven UI → ViewModel → Repository/API flow to separate rendering from business logic and make loading, success and error states explicit.",
+      "Used Whisper for transcription and Gemini for meeting summaries and action items.",
     ],
     challenge:
       "Integrating the AI meeting workflow — bot joins/initiates meetings, captures conversation, generates transcript — required managing async state across mobile app, backend, and AI system simultaneously (loading/error/success states, lifecycle-aware coroutine work).",
     impact:
-      "Built and shipped as the primary mobile client for an AI-driven meeting platform — covering meeting workflows, AI bot integration, and transcript delivery end-to-end on Android.",
+      "Demonstrates end-to-end product design, practical AI integration and asynchronous mobile, backend and AI workflows. Independent project; no user or performance metrics claimed.",
     mediaPaths: [
       "/projects/artivaa.png",
       "/projects/artivaa-2.png",
       "/projects/artivaa-3.png",
-      "/projects/artivaa-4.png",
       "/projects/artivaa-5.png",
       "/projects/artivaa-6.png",
       "/projects/artivaa-7.png",

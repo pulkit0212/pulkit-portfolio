@@ -20,11 +20,11 @@ export const experience: ExperienceRole[] = [
     period: "May 2024–Present",
     highlights: [
       "Owns Android dev lifecycle for POS product line (retail ERP)",
-      "Built MVVM + Jetpack Compose modules, reusable components",
+      "Developed Android inventory modules using MVVM, Kotlin, Room and offline workflows",
       "Team Lead for Android — mentors 2 juniors",
-      "Modernized legacy Java → Kotlin + MVVM",
+      "Introduced Kotlin incrementally while maintaining legacy Java modules",
       "Shipped to Play Store w/ tablet + landscape support",
-      "Implemented CI/CD pipeline for unit testing",
+      "Implemented CI/CD for automated builds and unit tests",
     ],
   },
   {
@@ -34,7 +34,7 @@ export const experience: ExperienceRole[] = [
     location: "Jaipur",
     period: "Aug 2021–Apr 2024",
     highlights: [
-      "Built 12+ apps across E-commerce, Fintech, Healthcare",
+      "Built 12+ apps across E-commerce, Fintech, Healthcare; Android and Flutter",
       "Migrated legacy Java apps to Kotlin, modular architecture",
       "Led small dev teams, mentored on clean code + testing",
     ],
