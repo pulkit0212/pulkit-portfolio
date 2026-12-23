@@ -37,7 +37,7 @@ export function Hero() {
                   size="lg"
                   className="w-full sm:w-auto"
                 >
-                  Request CV
+                  Download CV
                 </Button>
                 <Button
                   href={site.github}
