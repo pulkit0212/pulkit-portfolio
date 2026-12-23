@@ -11,7 +11,7 @@ export const site = {
   github: "https://github.com/pulkit0212",
   linkedin: "https://www.linkedin.com/in/pulkit-sharma-137861126",
   locationPreference: "Gurgaon, Noida, Bengaluru, Pune & Mumbai",
-  resumePath: "mailto:pulkit.sharma88548@gmail.com?subject=Resume%20request",
+  resumePath: "/Pulkit_Sharma_Senior_Android_Engineer_Immediate_Joiner.pdf",
   ogImagePath: "/og-image.png",
   title: "Pulkit Sharma — Senior Android Developer",
   description:
