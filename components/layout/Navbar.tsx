@@ -77,7 +77,7 @@ export function Navbar() {
 
         <div className="mt-auto flex flex-col gap-3 border-t border-border pt-5">
           <Button href={site.resumePath} variant="secondary" size="sm">
-            Resume
+            Request CV
           </Button>
           <div className="flex items-center justify-between gap-2">
             <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
@@ -144,7 +144,7 @@ export function Navbar() {
               className="mt-4 w-full"
               onClick={() => setOpen(false)}
             >
-              Resume
+              Request CV
             </Button>
           </div>
         ) : null}
