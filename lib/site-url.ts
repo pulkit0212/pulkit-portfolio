@@ -6,6 +6,10 @@ export function getSiteUrl(): string {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (explicit) return explicit.replace(/\/$/, "");
 
+  if (process.env.VERCEL_ENV === "production") {
+    return "https://pulkit-portfolio-beige.vercel.app";
+  }
+
   const production = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
   if (production) return `https://${production.replace(/\/$/, "")}`;
 

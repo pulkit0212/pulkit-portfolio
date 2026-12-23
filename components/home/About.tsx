@@ -26,7 +26,7 @@ export function About() {
           <Reveal delay={0.05}>
             <div className="space-y-4">
               <p className="max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-                5+ years shipping Android products end to end. B.Tech in Computer
+                6+ years shipping Android products end to end. B.Tech in Computer
                 Science from Amity University (2020). Based in Gurgaon; open to{" "}
                 {site.locationPreference}.
               </p>

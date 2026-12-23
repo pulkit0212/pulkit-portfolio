@@ -13,6 +13,7 @@ export const skillGroups = [
       "MVVM",
       "Clean Architecture",
       "Multi-Module",
+      "Flutter / Dart",
     ],
   },
   {
@@ -20,6 +21,9 @@ export const skillGroups = [
     title: "Systems",
     items: [
       "Coroutines",
+      "Flow",
+      "Offline-first architecture",
+      "Unit testing",
       "RxJava",
       "Room",
       "Retrofit",
