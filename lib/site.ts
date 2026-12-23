@@ -37,7 +37,7 @@ export const navLinks = [
 ] as const;
 
 export const hero = {
-  eyebrow: "Senior Android Engineer · 6+ Years · SDE-II",
+  eyebrow: "Senior Android Engineer · 6+ Years · Available for immediate joining",
   headline:
     "I build Android apps that go from zero to production — and stay there.",
   support:
